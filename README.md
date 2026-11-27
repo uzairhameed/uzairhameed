@@ -62,13 +62,14 @@ I'm an **Associate DevOps Engineer** based in Lahore, Pakistan 🇵🇰, current
 
 ## 🤝 Open Source Contributions
 
-I enjoy contributing to projects I actually use — fixing real gaps, improving docs, and making things more secure.
+I enjoy contributing to projects I actually use — fixing real gaps, improving documentation, and making things more secure and reliable.
 
 | Project | PR | What I Did | Status |
 |---|---|---|---|
-| [etcd-io/website](https://github.com/etcd-io/website) | [#1174](https://github.com/etcd-io/website/pull/1174) | Added missing Docker installation instructions for v3.5, v3.6 & v3.7 — the official docs had no Docker section despite the release notes including it | ✅ Merged |
-| [kubestellar/kubestellar-mcp](https://github.com/kubestellar/kubestellar-mcp) | [#239](https://github.com/kubestellar/kubestellar-mcp/pull/239) | Added `.github/CODEOWNERS` to enforce review routing on critical MCP tool handler paths (`cmd/`, `pkg/`, `commands/`) — fixed a Scorecard security finding where only 10/24 changesets had an approving review | ✅ Merged |
-| [metal3-io/metal3-io.github.io](https://github.com/metal3-io/metal3-io.github.io) | [#633](https://github.com/metal3-io/metal3-io.github.io/pull/633) | Fix broken link in network-configuration FAQ | ✅ Merged |
+| [open-telemetry/opentelemetry-dotnet-contrib](https://github.com/open-telemetry/opentelemetry-dotnet-contrib) | [#6141](https://github.com/open-telemetry/opentelemetry-dotnet-contrib/pull/6141) | Fixed missing `container.id` detection on AWS ECS Fargate by adding a fallback to the ECS Metadata V4 `DockerId` when `/proc/self/cgroup` does not provide a container ID. Added cross-platform test coverage. | 🟡 Pending Review |
+| [etcd-io/website](https://github.com/etcd-io/website) | [#1174](https://github.com/etcd-io/website/pull/1174) | Added missing Docker installation instructions for v3.5, v3.6 & v3.7 — the official docs had no Docker section despite the release notes including it. | ✅ Merged |
+| [kubestellar/kubestellar-mcp](https://github.com/kubestellar/kubestellar-mcp) | [#239](https://github.com/kubestellar/kubestellar-mcp/pull/239) | Added `.github/CODEOWNERS` to enforce review routing on critical MCP tool handler paths (`cmd/`, `pkg/`, `commands/`) — fixed a Scorecard security finding where only 10/24 changesets had an approving review. | ✅ Merged |
+| [metal3-io/metal3-io.github.io](https://github.com/metal3-io/metal3-io.github.io) | [#633](https://github.com/metal3-io/metal3-io.github.io/pull/633) | Fixed a broken link in the network-configuration FAQ. | ✅ Merged |
 
 ---
 
