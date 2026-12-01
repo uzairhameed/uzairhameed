@@ -1,0 +1,34 @@
+# Merged pull requests
+
+6 merged · 3 open · 10 total, across repositories I don't own.
+
+[← Back to profile](https://github.com/uzairhameed)
+
+## [metal3-io/metal3-io.github.io](https://github.com/metal3-io/metal3-io.github.io)
+
+- [#656](https://github.com/metal3-io/metal3-io.github.io/pull/656) Update black pre-commit hook to fix CI on Python 3.14 (merged 2026-11-05)
+- [#633](https://github.com/metal3-io/metal3-io.github.io/pull/633) Fix broken OpenStack network data format link (merged 2026-06-11)
+
+## [metal3-io/ironic-standalone-operator](https://github.com/metal3-io/ironic-standalone-operator)
+
+- [#854](https://github.com/metal3-io/ironic-standalone-operator/pull/854) 📖 Document periodic functional workflow maintenance (merged 2026-10-05)
+
+## [meshery/meshery](https://github.com/meshery/meshery)
+
+- [#20146](https://github.com/meshery/meshery/pull/20146)  introduction for Uzair Hameed (merged 2026-06-19)
+
+## [kubestellar/kubestellar-mcp](https://github.com/kubestellar/kubestellar-mcp)
+
+- [#239](https://github.com/kubestellar/kubestellar-mcp/pull/239) fix: add CODEOWNERS to enforce review routing (merged 2026-06-10)
+
+## [etcd-io/website](https://github.com/etcd-io/website)
+
+- [#1174](https://github.com/etcd-io/website/pull/1174) docs: add Docker installation instructions (merged 2026-06-08)
+
+## Open pull requests
+
+- [open-telemetry/opentelemetry-dotnet-contrib#6141](https://github.com/open-telemetry/opentelemetry-dotnet-contrib/pull/6141) [Resources.AWS] Fall back to ECS metadata DockerId for container.id (opened 2026-11-27)
+- [meshery/meshkit#1088](https://github.com/meshery/meshkit/pull/1088) fix: treat missing/disabled endpoint as no-op tracing, not an error (opened 2026-08-11)
+- [meshery/meshery#20898](https://github.com/meshery/meshery/pull/20898) feat: expose OTEL_CONFIG in Helm chart values.yaml, disabled by default (opened 2026-07-22)
+
+_Generated automatically. Do not edit by hand._
