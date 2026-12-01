@@ -17,7 +17,7 @@ from collections import defaultdict
 from datetime import datetime, timedelta, timezone
 
 USER = os.environ.get("GH_USER", "uzairhameed")
-RECENT_COUNT = 3
+RECENT_COUNT = 2
 QUERY = f"author:{USER} type:pr -user:{USER}"
 ASSETS = "assets"
 
