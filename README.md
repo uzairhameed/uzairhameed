@@ -46,7 +46,6 @@ I ship and operate containerized workloads across **Kubernetes** and **AWS (ECS 
 |---|---|---|
 | [metal3-io/metal3-io.github.io](https://github.com/metal3-io/metal3-io.github.io) | [#656 Update black pre-commit hook to fix CI on Python 3.14](https://github.com/metal3-io/metal3-io.github.io/pull/656) | 2026-11-05 |
 | [metal3-io/ironic-standalone-operator](https://github.com/metal3-io/ironic-standalone-operator) | [#854 📖 Document periodic functional workflow maintenance](https://github.com/metal3-io/ironic-standalone-operator/pull/854) | 2026-10-05 |
-| [meshery/meshery](https://github.com/meshery/meshery) | [#20146  introduction for Uzair Hameed](https://github.com/meshery/meshery/pull/20146) | 2026-06-19 |
 <!--RECENT_PRS_END-->
  
 **[See all merged / open PRs →](https://github.com/uzairhameed/uzairhameed/blob/main/CONTRIBUTIONS.md)**

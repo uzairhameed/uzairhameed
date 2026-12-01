@@ -15,7 +15,7 @@
 <text x="415.0" y="148" font-size="13" text-anchor="middle" fill="#57606a">Open</text>
 <rect x="401.0" y="160" width="28" height="3" rx="1.5" fill="#9a6700"/>
 <line x1="491.6" y1="88" x2="491.6" y2="160" stroke="#d0d7de"/>
-<text x="568.2" y="124" font-size="42" font-weight="700" text-anchor="middle" fill="#1f2328">59</text>
+<text x="568.2" y="124" font-size="42" font-weight="700" text-anchor="middle" fill="#1f2328">60</text>
 <text x="568.2" y="148" font-size="13" text-anchor="middle" fill="#57606a">Commits (12 mo)</text>
 <rect x="554.2" y="160" width="28" height="3" rx="1.5" fill="#8250df"/>
 <line x1="644.8" y1="88" x2="644.8" y2="160" stroke="#d0d7de"/>
