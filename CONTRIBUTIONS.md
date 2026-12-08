@@ -1,6 +1,6 @@
 # Merged pull requests
 
-6 merged · 3 open · 10 total, across repositories I don't own.
+6 merged · 4 open · 11 total, across repositories I don't own.
 
 [← Back to profile](https://github.com/uzairhameed)
 
@@ -27,6 +27,7 @@
 
 ## Open pull requests
 
+- [open-telemetry/opentelemetry-ruby-contrib#2767](https://github.com/open-telemetry/opentelemetry-ruby-contrib/pull/2767) test(httpx): read Traceparent from WebMock request signature (opened 2026-12-08)
 - [open-telemetry/opentelemetry-dotnet-contrib#6141](https://github.com/open-telemetry/opentelemetry-dotnet-contrib/pull/6141) [Resources.AWS] Fall back to ECS metadata DockerId for container.id (opened 2026-11-27)
 - [meshery/meshkit#1088](https://github.com/meshery/meshkit/pull/1088) fix: treat missing/disabled endpoint as no-op tracing, not an error (opened 2026-08-11)
 - [meshery/meshery#20898](https://github.com/meshery/meshery/pull/20898) feat: expose OTEL_CONFIG in Helm chart values.yaml, disabled by default (opened 2026-07-22)
