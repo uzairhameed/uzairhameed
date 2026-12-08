@@ -42,10 +42,11 @@ I ship and operate containerized workloads across **Kubernetes** and **AWS (ECS 
 ## Open source contributions
  
 <!--RECENT_PRS_START-->
-| Project | Pull request | Merged |
-|---|---|---|
-| [metal3-io/metal3-io.github.io](https://github.com/metal3-io/metal3-io.github.io) | [#656 Update black pre-commit hook to fix CI on Python 3.14](https://github.com/metal3-io/metal3-io.github.io/pull/656) | 2026-11-05 |
-| [metal3-io/ironic-standalone-operator](https://github.com/metal3-io/ironic-standalone-operator) | [#854 📖 Document periodic functional workflow maintenance](https://github.com/metal3-io/ironic-standalone-operator/pull/854) | 2026-10-05 |
+| Project | Pull request | Status | Date |
+|---|---|---|---|
+| [open-telemetry/opentelemetry-ruby-contrib](https://github.com/open-telemetry/opentelemetry-ruby-contrib) | [#2767 test(httpx): read Traceparent from WebMock request signature](https://github.com/open-telemetry/opentelemetry-ruby-contrib/pull/2767) | Open | 2026-12-08 |
+| [open-telemetry/opentelemetry-dotnet-contrib](https://github.com/open-telemetry/opentelemetry-dotnet-contrib) | [#6141 [Resources.AWS] Fall back to ECS metadata DockerId for container.id](https://github.com/open-telemetry/opentelemetry-dotnet-contrib/pull/6141) | Open | 2026-11-27 |
+| [metal3-io/metal3-io.github.io](https://github.com/metal3-io/metal3-io.github.io) | [#656 Update black pre-commit hook to fix CI on Python 3.14](https://github.com/metal3-io/metal3-io.github.io/pull/656) | Merged | 2026-11-05 |
 <!--RECENT_PRS_END-->
  
 **[See all merged / open PRs →](https://github.com/uzairhameed/uzairhameed/blob/main/CONTRIBUTIONS.md)**
