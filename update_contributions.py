@@ -17,7 +17,7 @@ from collections import defaultdict
 from datetime import datetime, timedelta, timezone
 
 USER = os.environ.get("GH_USER", "uzairhameed")
-RECENT_COUNT = 2
+RECENT_COUNT = 3
 QUERY = f"author:{USER} type:pr -user:{USER}"
 ASSETS = "assets"
 
@@ -46,26 +46,6 @@ def fetch_all_prs():
         check=True, capture_output=True, text=True,
     ).stdout
     return [json.loads(line) for line in out.splitlines() if line.strip()]
-
-
-def fetch_commits_12m():
-    now = datetime.now(timezone.utc)
-    start = now - timedelta(days=365)
-    fmt = "%Y-%m-%dT%H:%M:%SZ"
-    query = (
-        "query($login:String!,$from:DateTime!,$to:DateTime!){"
-        "user(login:$login){contributionsCollection(from:$from,to:$to)"
-        "{totalCommitContributions}}}"
-    )
-    out = subprocess.run(
-        ["gh", "api", "graphql", "-f", f"query={query}",
-         "-f", f"login={USER}",
-         "-f", f"from={start.strftime(fmt)}", "-f", f"to={now.strftime(fmt)}"],
-        check=True, capture_output=True, text=True,
-    ).stdout
-    data = json.loads(out)["data"]["user"]["contributionsCollection"]
-    return data["totalCommitContributions"]
-
 
 def parse(item):
     repo = item["repository_url"].split("repos/")[1]
@@ -101,7 +81,6 @@ def make_svg(theme, stats, updated):
         ("Total PRs", stats["total"], t["blue"]),
         ("Merged", stats["merged"], t["green"]),
         ("Open", stats["open"], t["yellow"]),
-        ("Commits (12 mo)", stats["commits"], t["purple"]),
         ("Repos contributed", stats["repos"], t["teal"]),
     ]
     tw = (w - 2 * pad) / len(tiles)
@@ -166,8 +145,7 @@ def main():
     args = parser.parse_args()
 
     if args.demo:
-        write_cards(args.demo, {"total": 9, "merged": 4, "open": 4,
-                                "commits": 312, "repos": 7})
+        write_cards(args.demo, {"total": 9, "merged": 4, "open": 4, "repos": 7})
         print(f"sample cards written to {args.demo}")
         return
 
@@ -181,20 +159,42 @@ def main():
         "total": len(prs),
         "merged": len(merged),
         "open": len(opened),
-        "commits": fetch_commits_12m(),
         "repos": len({p["repo"] for p in prs}),
     }
     write_cards(ASSETS, stats)
 
-    rows = ["| Project | Pull request | Merged |", "|---|---|---|"]
-    for p in merged[:RECENT_COUNT]:
+    # Combine merged and open PRs
+    recent = sorted(
+        merged + opened,
+        key=lambda p: (
+            p["merged_at"] if p["state"] == "merged"
+            else p["created_at"]
+        ),
+        reverse=True,
+    )
+
+    rows = [
+        "| Project | Pull request | Status | Date |",
+        "|---|---|---|---|",
+    ]
+
+    for p in recent[:RECENT_COUNT]:
+        status = "Merged" if p["state"] == "merged" else "Open"
+        pr_date = (
+            p["merged_at"]
+            if p["state"] == "merged"
+            else p["created_at"]
+        )
+
         rows.append(
             f"| [{p['repo']}](https://github.com/{p['repo']}) "
             f"| [#{p['number']} {p['title']}]({p['url']}) "
-            f"| {date(p['merged_at'])} |"
+            f"| {status} "
+            f"| {date(pr_date)} |"
         )
+        
     if len(rows) == 2:
-        rows.append("| | No merged pull requests yet | |")
+        rows.append("| | No pull requests yet | | |")
 
     with open("README.md", encoding="utf-8") as f:
         readme = f.read()
@@ -238,7 +238,7 @@ def main():
         f.write("\n".join(lines) + "\n")
 
     print(f"total={stats['total']} merged={stats['merged']} "
-          f"open={stats['open']} commits={stats['commits']} repos={stats['repos']}")
+          f"open={stats['open']} repos={stats['repos']}")
 
 
 if __name__ == "__main__":
