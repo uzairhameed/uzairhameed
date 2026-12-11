@@ -1,6 +1,6 @@
 # Merged pull requests
 
-6 merged · 4 open · 11 total, across repositories I don't own.
+7 merged · 3 open · 11 total, across repositories I don't own.
 
 [← Back to profile](https://github.com/uzairhameed)
 
@@ -8,6 +8,10 @@
 
 - [#656](https://github.com/metal3-io/metal3-io.github.io/pull/656) Update black pre-commit hook to fix CI on Python 3.14 (merged 2026-11-05)
 - [#633](https://github.com/metal3-io/metal3-io.github.io/pull/633) Fix broken OpenStack network data format link (merged 2026-06-11)
+
+## [open-telemetry/opentelemetry-dotnet-contrib](https://github.com/open-telemetry/opentelemetry-dotnet-contrib)
+
+- [#6141](https://github.com/open-telemetry/opentelemetry-dotnet-contrib/pull/6141) [Resources.AWS] Fall back to ECS metadata DockerId for container.id (merged 2026-12-11)
 
 ## [metal3-io/ironic-standalone-operator](https://github.com/metal3-io/ironic-standalone-operator)
 
@@ -28,7 +32,6 @@
 ## Open pull requests
 
 - [open-telemetry/opentelemetry-ruby-contrib#2767](https://github.com/open-telemetry/opentelemetry-ruby-contrib/pull/2767) test(httpx): read Traceparent from WebMock request signature (opened 2026-12-08)
-- [open-telemetry/opentelemetry-dotnet-contrib#6141](https://github.com/open-telemetry/opentelemetry-dotnet-contrib/pull/6141) [Resources.AWS] Fall back to ECS metadata DockerId for container.id (opened 2026-11-27)
 - [meshery/meshkit#1088](https://github.com/meshery/meshkit/pull/1088) fix: treat missing/disabled endpoint as no-op tracing, not an error (opened 2026-08-11)
 - [meshery/meshery#20898](https://github.com/meshery/meshery/pull/20898) feat: expose OTEL_CONFIG in Helm chart values.yaml, disabled by default (opened 2026-07-22)
 

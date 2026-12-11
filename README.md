@@ -44,8 +44,8 @@ I ship and operate containerized workloads across **Kubernetes** and **AWS**, au
 <!--RECENT_PRS_START-->
 | Project | Pull request | Status | Date |
 |---|---|---|---|
+| [open-telemetry/opentelemetry-dotnet-contrib](https://github.com/open-telemetry/opentelemetry-dotnet-contrib) | [#6141 [Resources.AWS] Fall back to ECS metadata DockerId for container.id](https://github.com/open-telemetry/opentelemetry-dotnet-contrib/pull/6141) | Merged | 2026-12-11 |
 | [open-telemetry/opentelemetry-ruby-contrib](https://github.com/open-telemetry/opentelemetry-ruby-contrib) | [#2767 test(httpx): read Traceparent from WebMock request signature](https://github.com/open-telemetry/opentelemetry-ruby-contrib/pull/2767) | Open | 2026-12-08 |
-| [open-telemetry/opentelemetry-dotnet-contrib](https://github.com/open-telemetry/opentelemetry-dotnet-contrib) | [#6141 [Resources.AWS] Fall back to ECS metadata DockerId for container.id](https://github.com/open-telemetry/opentelemetry-dotnet-contrib/pull/6141) | Open | 2026-11-27 |
 | [metal3-io/metal3-io.github.io](https://github.com/metal3-io/metal3-io.github.io) | [#656 Update black pre-commit hook to fix CI on Python 3.14](https://github.com/metal3-io/metal3-io.github.io/pull/656) | Merged | 2026-11-05 |
 <!--RECENT_PRS_END-->
  
