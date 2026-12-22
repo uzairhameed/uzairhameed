@@ -1,6 +1,6 @@
 # Merged pull requests
 
-7 merged · 3 open · 11 total, across repositories I don't own.
+7 merged · 4 open · 12 total, across repositories I don't own.
 
 [← Back to profile](https://github.com/uzairhameed)
 
@@ -31,6 +31,7 @@
 
 ## Open pull requests
 
+- [kubernetes/kubernetes#145264](https://github.com/kubernetes/kubernetes/pull/145264) Migrate PodStatus.ObservedGeneration minimum to declarative validation (opened 2026-12-22)
 - [open-telemetry/opentelemetry-ruby-contrib#2767](https://github.com/open-telemetry/opentelemetry-ruby-contrib/pull/2767) test(httpx): read Traceparent from WebMock request signature (opened 2026-12-08)
 - [meshery/meshkit#1088](https://github.com/meshery/meshkit/pull/1088) fix: treat missing/disabled endpoint as no-op tracing, not an error (opened 2026-08-11)
 - [meshery/meshery#20898](https://github.com/meshery/meshery/pull/20898) feat: expose OTEL_CONFIG in Helm chart values.yaml, disabled by default (opened 2026-07-22)
