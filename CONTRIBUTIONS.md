@@ -1,6 +1,6 @@
 # Merged pull requests
 
-7 merged · 4 open · 12 total, across repositories I don't own.
+7 merged · 6 open · 14 total, across repositories I don't own.
 
 [← Back to profile](https://github.com/uzairhameed)
 
@@ -31,6 +31,8 @@
 
 ## Open pull requests
 
+- [open-telemetry/opentelemetry-lambda#3061](https://github.com/open-telemetry/opentelemetry-lambda/pull/3061) ci: determine distro working directories from changed files (opened 2026-12-23)
+- [open-telemetry/opentelemetry-lambda#3057](https://github.com/open-telemetry/opentelemetry-lambda/pull/3057) feat(collector): support faas.invocation.id in coldstartprocessor (opened 2026-12-23)
 - [kubernetes/kubernetes#145264](https://github.com/kubernetes/kubernetes/pull/145264) Migrate PodStatus.ObservedGeneration minimum to declarative validation (opened 2026-12-22)
 - [open-telemetry/opentelemetry-ruby-contrib#2767](https://github.com/open-telemetry/opentelemetry-ruby-contrib/pull/2767) test(httpx): read Traceparent from WebMock request signature (opened 2026-12-08)
 - [meshery/meshkit#1088](https://github.com/meshery/meshkit/pull/1088) fix: treat missing/disabled endpoint as no-op tracing, not an error (opened 2026-08-11)

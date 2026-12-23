@@ -44,9 +44,9 @@ I ship and operate containerized workloads across **Kubernetes** and **AWS**, au
 <!--RECENT_PRS_START-->
 | Project | Pull request | Status | Date |
 |---|---|---|---|
+| [open-telemetry/opentelemetry-lambda](https://github.com/open-telemetry/opentelemetry-lambda) | [#3061 ci: determine distro working directories from changed files](https://github.com/open-telemetry/opentelemetry-lambda/pull/3061) | Open | 2026-12-23 |
+| [open-telemetry/opentelemetry-lambda](https://github.com/open-telemetry/opentelemetry-lambda) | [#3057 feat(collector): support faas.invocation.id in coldstartprocessor](https://github.com/open-telemetry/opentelemetry-lambda/pull/3057) | Open | 2026-12-23 |
 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | [#145264 Migrate PodStatus.ObservedGeneration minimum to declarative validation](https://github.com/kubernetes/kubernetes/pull/145264) | Open | 2026-12-22 |
-| [open-telemetry/opentelemetry-dotnet-contrib](https://github.com/open-telemetry/opentelemetry-dotnet-contrib) | [#6141 [Resources.AWS] Fall back to ECS metadata DockerId for container.id](https://github.com/open-telemetry/opentelemetry-dotnet-contrib/pull/6141) | Merged | 2026-12-11 |
-| [open-telemetry/opentelemetry-ruby-contrib](https://github.com/open-telemetry/opentelemetry-ruby-contrib) | [#2767 test(httpx): read Traceparent from WebMock request signature](https://github.com/open-telemetry/opentelemetry-ruby-contrib/pull/2767) | Open | 2026-12-08 |
 <!--RECENT_PRS_END-->
  
 **[See all merged / open PRs →](https://github.com/uzairhameed/uzairhameed/blob/main/CONTRIBUTIONS.md)**
