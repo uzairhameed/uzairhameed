@@ -44,7 +44,7 @@ I ship and operate containerized workloads across **Kubernetes** and **AWS**, au
 <!--RECENT_PRS_START-->
 | Project | Pull request | Status | Date |
 |---|---|---|---|
-| [open-telemetry/opentelemetry-lambda](https://github.com/open-telemetry/opentelemetry-lambda) | [#3061 ci: determine distro working directories from changed files](https://github.com/open-telemetry/opentelemetry-lambda/pull/3061) | Open | 2026-12-23 |
+| [open-telemetry/opentelemetry-lambda](https://github.com/open-telemetry/opentelemetry-lambda) | [#3061 ci: determine distro working directories from changed files](https://github.com/open-telemetry/opentelemetry-lambda/pull/3061) | Merged | 2026-12-24 |
 | [open-telemetry/opentelemetry-lambda](https://github.com/open-telemetry/opentelemetry-lambda) | [#3057 feat(collector): support faas.invocation.id in coldstartprocessor](https://github.com/open-telemetry/opentelemetry-lambda/pull/3057) | Open | 2026-12-23 |
 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | [#145264 Migrate PodStatus.ObservedGeneration minimum to declarative validation](https://github.com/kubernetes/kubernetes/pull/145264) | Open | 2026-12-22 |
 <!--RECENT_PRS_END-->
