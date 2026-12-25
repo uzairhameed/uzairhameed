@@ -1,17 +1,18 @@
 # Merged pull requests
 
-8 merged · 5 open · 14 total, across repositories I don't own.
+9 merged · 5 open · 15 total, across repositories I don't own.
 
 [← Back to profile](https://github.com/uzairhameed)
+
+## [open-telemetry/opentelemetry-lambda](https://github.com/open-telemetry/opentelemetry-lambda)
+
+- [#3057](https://github.com/open-telemetry/opentelemetry-lambda/pull/3057) feat(collector): support faas.invocation.id in coldstartprocessor (merged 2026-12-25)
+- [#3061](https://github.com/open-telemetry/opentelemetry-lambda/pull/3061) ci: determine distro working directories from changed files (merged 2026-12-24)
 
 ## [metal3-io/metal3-io.github.io](https://github.com/metal3-io/metal3-io.github.io)
 
 - [#656](https://github.com/metal3-io/metal3-io.github.io/pull/656) Update black pre-commit hook to fix CI on Python 3.14 (merged 2026-11-05)
 - [#633](https://github.com/metal3-io/metal3-io.github.io/pull/633) Fix broken OpenStack network data format link (merged 2026-06-11)
-
-## [open-telemetry/opentelemetry-lambda](https://github.com/open-telemetry/opentelemetry-lambda)
-
-- [#3061](https://github.com/open-telemetry/opentelemetry-lambda/pull/3061) ci: determine distro working directories from changed files (merged 2026-12-24)
 
 ## [open-telemetry/opentelemetry-dotnet-contrib](https://github.com/open-telemetry/opentelemetry-dotnet-contrib)
 
@@ -35,7 +36,7 @@
 
 ## Open pull requests
 
-- [open-telemetry/opentelemetry-lambda#3057](https://github.com/open-telemetry/opentelemetry-lambda/pull/3057) feat(collector): support faas.invocation.id in coldstartprocessor (opened 2026-12-23)
+- [podman-desktop/extension-kubernetes-dashboard#1693](https://github.com/podman-desktop/extension-kubernetes-dashboard/pull/1693) fix: check apiVersion when identifying Kubernetes Status responses (opened 2026-12-25)
 - [kubernetes/kubernetes#145264](https://github.com/kubernetes/kubernetes/pull/145264) Migrate PodStatus.ObservedGeneration minimum to declarative validation (opened 2026-12-22)
 - [open-telemetry/opentelemetry-ruby-contrib#2767](https://github.com/open-telemetry/opentelemetry-ruby-contrib/pull/2767) test(httpx): read Traceparent from WebMock request signature (opened 2026-12-08)
 - [meshery/meshkit#1088](https://github.com/meshery/meshkit/pull/1088) fix: treat missing/disabled endpoint as no-op tracing, not an error (opened 2026-08-11)
