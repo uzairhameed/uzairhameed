@@ -32,9 +32,9 @@ I ship and operate containerized workloads across **Kubernetes** and **AWS**, au
 <!--RECENT_PRS_START-->
 | Project | Pull request | Status | Date |
 |---|---|---|---|
+| [meshery/meshery](https://github.com/meshery/meshery) | [#20898 fix(helm): document optional OTEL_CONFIG tracing value](https://github.com/meshery/meshery/pull/20898) | Merged | 2026-12-29 |
 | [podman-desktop/extension-kubernetes-dashboard](https://github.com/podman-desktop/extension-kubernetes-dashboard) | [#1693 fix: check apiVersion when identifying Kubernetes Status responses](https://github.com/podman-desktop/extension-kubernetes-dashboard/pull/1693) | Open | 2026-12-25 |
 | [open-telemetry/opentelemetry-lambda](https://github.com/open-telemetry/opentelemetry-lambda) | [#3057 feat(collector): support faas.invocation.id in coldstartprocessor](https://github.com/open-telemetry/opentelemetry-lambda/pull/3057) | Merged | 2026-12-25 |
-| [open-telemetry/opentelemetry-lambda](https://github.com/open-telemetry/opentelemetry-lambda) | [#3061 ci: determine distro working directories from changed files](https://github.com/open-telemetry/opentelemetry-lambda/pull/3061) | Merged | 2026-12-24 |
 <!--RECENT_PRS_END-->
  
 **[See all merged / open PRs →](https://github.com/uzairhameed/uzairhameed/blob/main/CONTRIBUTIONS.md)**
