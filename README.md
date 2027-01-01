@@ -32,9 +32,9 @@ I ship and operate containerized workloads across **Kubernetes** and **AWS**, au
 <!--RECENT_PRS_START-->
 | Project | Pull request | Status | Date |
 |---|---|---|---|
+| [open-telemetry/otel-arrow](https://github.com/open-telemetry/otel-arrow) | [#5321 chore(otap-dataflow): validate all example configs](https://github.com/open-telemetry/otel-arrow/pull/5321) | Open | 2026-12-31 |
 | [meshery/meshery](https://github.com/meshery/meshery) | [#27485 docs: explain how to enable tracing with Helm](https://github.com/meshery/meshery/pull/27485) | Merged | 2026-12-29 |
 | [meshery/meshkit](https://github.com/meshery/meshkit) | [#1088 fix(tracing): disable tracing cleanly without an endpoint](https://github.com/meshery/meshkit/pull/1088) | Merged | 2026-12-29 |
-| [meshery/meshery](https://github.com/meshery/meshery) | [#20898 fix(helm): document optional OTEL_CONFIG tracing value](https://github.com/meshery/meshery/pull/20898) | Merged | 2026-12-29 |
 <!--RECENT_PRS_END-->
  
 **[See all merged / open PRs →](https://github.com/uzairhameed/uzairhameed/blob/main/CONTRIBUTIONS.md)**

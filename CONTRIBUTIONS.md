@@ -1,6 +1,6 @@
 # Merged pull requests
 
-12 merged · 3 open · 16 total, across repositories I don't own.
+12 merged · 4 open · 17 total, across repositories I don't own.
 
 [← Back to profile](https://github.com/uzairhameed)
 
@@ -42,6 +42,7 @@
 
 ## Open pull requests
 
+- [open-telemetry/otel-arrow#5321](https://github.com/open-telemetry/otel-arrow/pull/5321) chore(otap-dataflow): validate all example configs (opened 2026-12-31)
 - [podman-desktop/extension-kubernetes-dashboard#1693](https://github.com/podman-desktop/extension-kubernetes-dashboard/pull/1693) fix: check apiVersion when identifying Kubernetes Status responses (opened 2026-12-25)
 - [kubernetes/kubernetes#145264](https://github.com/kubernetes/kubernetes/pull/145264) Migrate PodStatus.ObservedGeneration minimum to declarative validation (opened 2026-12-22)
 - [open-telemetry/opentelemetry-ruby-contrib#2767](https://github.com/open-telemetry/opentelemetry-ruby-contrib/pull/2767) test(httpx): read Traceparent from WebMock request signature (opened 2026-12-08)
